@@ -184,7 +184,7 @@ img {
   margin-top: 5%;
   row-gap: 1rem;
   border-radius: 10px;
-  background-image: url(back1.jpg);
+  background-image: url(backg.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -356,6 +356,41 @@ img {
 .button:hover {
   box-shadow: 0 10px 36px rgb(66, 104, 110);
 }
+
+.home {
+  display: grid;
+  place-items: center;
+}
+
+.home_data {
+  position: relative;
+  top: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: translateY(-3rem);
+}
+
+.home_title {
+  width: auto;
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.15;
+  text-align: center;
+}
+
+.home_title span {
+  color: var(--first-color);
+}
+
+.button {
+  width: auto;
+  margin: 0;
+}
+
 .section {
   padding-top: 3rem;
   padding-bottom: 2rem;
@@ -746,41 +781,34 @@ r{
 .skill_react{
   width: 42%;
 }
-.skill_bar::after {
-  content: "";
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, #ff5722, #ff9800);
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 0;
-  border-radius: 4px;
-  animation: fillSkillBar 2s ease-in-out forwards;
+.skill_figma{
+  width: 70%;
 }
-@keyframes fillSkillBar {
-  0% {
-    width: 0;
+.skill_flutter{
+  width: 55%;
+}
+@keyframes skillReveal {
+  from {
+    clip-path: inset(0 100% 0 0);
   }
-  50% {
-    width: inherit;
-  }
-  100% {
-    width: 0;
+  to {
+    clip-path: inset(0 0 0 0);
   }
 }
 
-.skill_bar::after {
-  content: "";
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, #ff5722, #ff9800);
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 0;
-  border-radius: 4px;
-  animation: fillSkillBar 3s infinite ease-in-out;
+.skill_bar {
+  z-index: 1;
+  background: linear-gradient(90deg, #4070f4, #4070f4);
+  transform-origin: left center;
+  animation: skillReveal 1.2s ease-out both;
+}
+
+.skills_container > div {
+  min-width: 0;
+}
+
+.skills_data {
+  min-height: 58px;
 }
 
 /* project */
@@ -1510,3 +1538,351 @@ h1{
       color: lightseagreen;
     }
   }
+
+/* Centered home hero */
+.home {
+  display: grid;
+  place-items: center;
+}
+
+.home_data {
+  position: absolute !important;
+  inset: 50% auto auto 50% !important;
+  width: 100% !important;
+  height: auto;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: translate(-50%, -50%) !important;
+}
+
+.home_title,
+.home_title span {
+  width: auto;
+  margin: 0;
+  text-align: center;
+}
+
+.home_title {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.15;
+}
+
+.home_title span {
+  color: var(--first-color);
+}
+
+.home_data .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-width: 9rem;
+  margin: 0;
+  padding: 0.75rem 2rem;
+}
+
+@media screen and (max-width: 576px) {
+  .home_data {
+    width: 100%;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  .home_title {
+    font-size: 1.8rem;
+  }
+}
+
+.home {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 2rem 4rem;
+}
+
+.home_data {
+  position: relative !important;
+  inset: auto !important;
+  grid-column: 1;
+  width: 100% !important;
+  align-items: flex-start;
+  text-align: left;
+  transform: none !important;
+  z-index: 2;
+}
+
+.home_title {
+  max-width: 520px;
+  text-align: left;
+}
+
+.home_data .button {
+  margin-left: 0;
+}
+
+.home_portrait {
+  grid-column: 2;
+  width: min(390px, 90%);
+  justify-self: end;
+  align-self: center;
+  overflow: hidden;
+  border: 10px solid rgba(255, 255, 255, 0.92);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 45px rgba(14, 36, 49, 0.24);
+}
+
+.home_portrait img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+@media screen and (max-width: 768px) {
+  .home {
+    grid-template-columns: 1fr;
+    padding: 2.5rem 1.25rem;
+  }
+
+  .home_data {
+    grid-column: 1;
+    grid-row: 1;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home_title {
+    text-align: center;
+  }
+
+  .home_portrait {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: center;
+    width: min(280px, 78%);
+    margin-top: 2rem;
+  }
+
+  .home_portrait img {
+    height: 300px;
+  }
+}
+
+/* Separate the Education and Skills sections cleanly. */
+.qualification__section {
+  height: auto;
+  min-height: 220vh;
+  padding: 3rem 2rem 18rem;
+  overflow: hidden;
+  background-color: #FDF7F4;
+}
+
+.qualification__sections {
+  padding-bottom: 2rem;
+}
+
+.qualification__data {
+  animation: none;
+  margin-bottom: 5.5rem;
+}
+
+.qualification__data:last-child {
+  margin-bottom: 0;
+}
+
+.qualification__line {
+  height: 10rem;
+  max-height: 10rem;
+}
+
+.skills.section {
+  clear: both;
+  border-top: 0;
+  position: relative;
+  z-index: 2;
+  margin-top: 0;
+  padding-top: 8rem;
+  background: #fff;
+}
+
+@media screen and (max-width: 768px) {
+  .qualification__section {
+    min-height: 180vh;
+    padding: 2.5rem 1rem 12rem;
+  }
+
+  .qualification__data {
+    margin-bottom: 4.5rem;
+  }
+
+  .qualification__line {
+    height: 8rem;
+    max-height: 8rem;
+  }
+
+  .skills.section {
+    padding-top: 6rem;
+  }
+}
+
+/* Hero layout */
+.home {
+  display: grid !important;
+  grid-template-columns: minmax(280px, 1fr) minmax(300px, 0.85fr) !important;
+  align-items: center !important;
+  gap: 3rem;
+  height: calc(100vh - 3rem) !important;
+  padding: 2.5rem 3.5rem;
+  overflow: hidden;
+}
+
+.home_data {
+  position: relative !important;
+  inset: auto !important;
+  grid-column: 1;
+  width: 100% !important;
+  margin: 0 !important;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  transform: none !important;
+}
+
+.home_title {
+  width: auto !important;
+  max-width: 520px;
+  margin: 0 0 1.75rem !important;
+  font-size: clamp(2.8rem, 5vw, 4.6rem) !important;
+  line-height: 1.12;
+  text-align: left !important;
+}
+
+.home_title span {
+  display: block;
+  margin-top: 0.15em;
+  color: #4070f4;
+}
+
+.home_data .button {
+  display: inline-flex;
+  width: auto !important;
+  margin: 0 !important;
+}
+
+.home_portrait {
+  grid-column: 2;
+  width: min(390px, 100%);
+  height: 480px;
+  justify-self: end;
+  align-self: center;
+  overflow: hidden;
+  border: 12px solid rgba(255, 255, 255, 0.96);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 20px 50px rgba(14, 36, 49, 0.25);
+}
+
+.home_portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+@media screen and (max-width: 768px) {
+  .home {
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+    min-height: calc(100vh - 3rem);
+    gap: 1.5rem;
+    padding: 2.5rem 1.25rem;
+  }
+
+  .home_data {
+    grid-column: 1;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home_title {
+    max-width: 100%;
+    text-align: center !important;
+    font-size: clamp(2.2rem, 10vw, 3.2rem) !important;
+  }
+
+  .home_portrait {
+    grid-column: 1;
+    width: min(300px, 82%);
+    height: 340px;
+    justify-self: center;
+  }
+}
+
+/* Education timeline uses the original qualification styles above. */
+
+.qualification__data .first {
+  min-height: 150px;
+  height: auto;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #e1e6ed;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.qualification__data .first .qualification__title,
+.qualification__data .first .qualification__subtitle,
+.qualification__data .first .services__modal-title,
+.qualification__data .first p2 {
+  margin-left: 0;
+  text-align: left;
+}
+
+.qualification__data .first .qualification__title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+}
+
+.qualification__data .first .qualification__subtitle {
+  display: block;
+  margin: 0 0 0.8rem;
+  font-size: 0.9rem;
+  color: #596b7a;
+  line-height: 1.5;
+}
+
+.qualification__data .first .services__modal-content {
+  padding-top: 0.25rem;
+  border-top: 1px solid #edf0f4;
+}
+
+.qualification__data .first .services__modal-title {
+  margin: 0.65rem 0 0.35rem;
+  font-size: 0.88rem;
+  color: #4070f4;
+}
+
+.qualification__data .first .services__modal-services {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.qualification__data .first p2 {
+  display: block;
+  color: #315fc9;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 768px) {
+  .qualification__data .first {
+    min-height: auto;
+    padding: 1rem;
+  }
+}
