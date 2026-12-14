@@ -49,23 +49,15 @@
     </header>
 
     <main class="main">
-      <section class="home bd_grid" id="home">
-        <div class="home_data" >
-          <h1 class="home_title">
-            Hi, <br>I'm 
-                  <h3 class="typing">DINESH KUMAR</h3>
-          <div class="wrapper one">
-            <div class="drop-main">
-                <div class="d">MERN</div><br>
-                <div class="r">Stack</div><br>
-                <div class="o">Developer</div>
-                <!-- <div class="p">P</div>
-                <div class="s">!</div> -->
-            </div>
-        </div>
+      <section class="home bd_grid" id="home" style="position:relative; display:grid; grid-template-columns:360px 390px; align-items:center; justify-content:center; justify-items:center; column-gap:clamp(24px,4vw,64px); height:calc(100vh - 3rem); padding:2rem; overflow:hidden; background-image:url('backg.jpg'); background-repeat:no-repeat; background-size:cover; background-position:center;">
+        <div class="home_data" style="position:relative !important; grid-column:1; left:auto; top:auto; width:360px; min-height:300px; margin:0; padding:42px 38px 34px; align-items:flex-start; justify-content:flex-start; text-align:left; transform:none !important; border-radius:18px; background:#fff; box-shadow:0 18px 45px rgba(14,36,49,.2); z-index:2;">
+          <h1 class="home_title" style="width:100%; max-width:290px; margin:0 0 28px; font-size:38px; line-height:1.18; text-align:left;">
+            Hi, I'm <span style="display:block; color:#4070f4; margin-top:8px;">DINESH KUMAR</span>
           </h1>
-          <div class="img"><img src="me.jpg" alt="" srcset=""></div>
-          <a href="contact.html" class="button"> Contact </a>
+          <a href="contact.html" class="button" style="margin:0;">Contact</a>
+        </div>
+        <div class="home_portrait" style="position:relative !important; grid-column:2; right:auto; top:auto; width:390px; height:480px; transform:none !important; overflow:hidden; border:12px solid rgba(255,255,255,.96); border-radius:20px; background:#fff; box-shadow:0 20px 50px rgba(14,36,49,.25); z-index:2;">
+          <img src="Image.jpg" alt="Dinesh Kumar" style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;" />
         </div>
 
         <!-- <div class="home_social"> -->
@@ -359,7 +351,7 @@
             </p3>
           </div>
           <div class="about__buttons">
-            <a href="resume2.jpg" class="button button--flex">
+            <a href="Dinesh Kumar V(Resume).pdf" class="button button--flex">
               <r>View Resume</r> <i class="fa-regular fa-file"></i></a>
           </div>
         </div>
@@ -367,158 +359,137 @@
 
        <!--==================== Qualifications ==================-->
       <section
-      class="qualification__section service__section"
-      id="qualification">
-    <h2 class="section-title">Education</h2>
-      <div
-        class="qualification__container container grid services__container">
-        <div class="qualification__tabs">
-          <div
-            class="qualification__button button--flex qualification__active"
-            data-target="#education">
-            <i class="uil uil-graduation-cap qualification__icon"></i>
+        class="qualification__section service__section"
+        id="qualification"
+        style="height: auto; min-height: 220vh; padding-top: 3rem; padding-bottom: 18rem; overflow: hidden; background-color: #FDF7F4;">
+        <h2 class="section-title">Education</h2>
+        <div class="qualification__container container grid services__container">
+          <div class="qualification__tabs">
+            <div
+              class="qualification__button button--flex qualification__active"
+              data-target="#education">
+              <i class="uil uil-graduation-cap qualification__icon"></i>
+            </div>
           </div>
-        </div>
 
-        <div class="qualification__sections">
-          <!--====== Qualification Content 1 ======-->
-          <div
-            class="qualification__content qualifiation__active services__content"
-            data-content
-            id="education">
-            <!--====== Qualification 1 ======-->
-            <div class="qualification__data">
-              <div class="first">
-                <h3 class="qualification__title">COLLEGE [UG]</h3>
-                <span class="qualification__subtitle"
-                  >Arulmigu Palaniandavar College, Palani -2021 - 2024</span>
-                <div class="qualification__calender">
-                  <i class="uil uil-calendar-alt"></i>
-                  <br>
+          <div class="qualification__sections">
+            <div
+              class="qualification__content qualifiation__active services__content"
+              data-content
+              id="education">
+
+              <!-- PG -->
+              <div class="qualification__data">
+                <div></div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
                 </div>
-                <div class="services__modal">
-                  <div class="services__modal-content">
-                    <h4 class="services__modal-title">College Summary :</h4>
-                    <i class="uil uil-times services__modal-close"></i>
-                    <ul class="services__modal-services grid">
-                      <!-- <li class="services__modal-service">
-                      </li> -->
-                      <li class="services__modal-service">
-                        <p2>Scored an aggregate of 6.8 CGPA.</p2>
-                      </li><br>
-                      <!-- <li class="services__modal-service">
-                      </li> -->
-                      <!-- <li class="services__modal-service">
-                        <i
-                          class="uil uil-check-circle services__moda-icon"></i>
-                      </li> -->
-                    </ul>
+                <div class="fr">
+                  <h3 class="qualification__title">COLLEGE [PG]</h3>
+                  <span class="qualification__subtitle">Kongu Engineering College - 2025 - 2027</span>
+                  <div class="services__modal">
+                    <div class="services__modal-content">
+                      <h4 class="services__modal-title">College Summary :</h4>
+                      <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                          <p2>Scored an aggregate of 7.9 CGPA.</p2>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div>
-                <span class="qualification__rounder"></span>
-                <span class="qualification__line"></span>
-              </div>
-            </div>
 
-            <!--====== Qualification 2 ======-->
-            <div class="qualification__data">
-              <div></div>
-
-              <div>
-                <span class="qualification__rounder"></span>
-                <!-- <span class="qualification__line"></span> -->
-              </div>
-              <div class="fr" id="fr">
-                <h3 class="qualification__title">HSC</h3>
-                <span class="qualification__subtitle"
-                  >Swamy matric High School - 2021</span>
-                <!-- <div class="qualification__calender">
-                  <i class="uil uil-calendar-alt"></i>
-                  <br>
-                </div> -->
-                <div class="services__modal">
-                  <div class="services__modal-content">
-                    <h4 class="services__modal-title">
-                      Class 11th,12th Summary :
-                    </h4>
-                    <i class="uil uil-times services__modal-close"></i>
-                    <ul class="services__modal-services grid">
-                        <p2>
-                          Subjects studied: Tamil, English, Computer Sciences, Maths, Physics, Chemistry.
-                        </p2><br><br>
-                      </li>
-                      <li class="services__modal-service">
-                        <i
-                          class="uil uil-check-circle services__moda-icon"></i>
-                        <p2>Scored 80.5%</p2>
-                      </li>
-                    </ul>
+              <!-- UG -->
+              <div class="qualification__data">
+                <div class="first">
+                  <h3 class="qualification__title">COLLEGE [UG]</h3>
+                  <span class="qualification__subtitle">Arulmigu Palaniandavar College, Palani - 2021 - 2024</span>
+                  <div class="services__modal">
+                    <div class="services__modal-content">
+                      <h4 class="services__modal-title">College Summary :</h4>
+                      <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                          <p2>Scored an aggregate of 6.9 CGPA.</p2>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
                 </div>
               </div>
-            </div>
 
-            <!--====== Qualification 3 ======-->
-            <div>
-            <div class="qualification__data">
-              <div class="two">
-                <h3 class="qualification__title">SSLC</h3>
-                <span class="qualification__subtitle"
-                  >Velan Vikhass matric High School - 2019</span>
-                <!-- <div class="qualification__calender">
-                  <i class="uil uil-calendar-alt"></i>
-                </div> -->
-                <div class="services__modal">
-                  <div class="services__modal-content">
-                    <h4 class="services__modal-title">
-                      Class 10th Summary :
-                    </h4>
-                    <i class="uil uil-times services__modal-close"></i>
-                    <ul class="services__modal-services grid">
-                        <p2>
-                          Subjects studied: Tamil, English, Maths, Science,
-                          Social Sciences.
-                        </p2><br><br>
-                      </li>
-                        <p3>Scored - 71%</p3>
-                      </li><br>
-                      <!-- <li class="services__modal-service">
-                        <i
-                          class="uil uil-check-circle services__modal-icon"
-                        ></i>
-                      </li> -->
-                    </ul>
+              <!-- HSC -->
+              <div class="qualification__data">
+                <div></div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                </div>
+                <div class="fr">
+                  <h3 class="qualification__title">HSC</h3>
+                  <span class="qualification__subtitle">Swamy matric High School - 2021</span>
+                  <div class="services__modal">
+                    <div class="services__modal-content">
+                      <h4 class="services__modal-title">Class 11th,12th Summary :</h4>
+                      <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                          <p2>Subjects studied: Tamil, English, Computer Sciences, Maths, Physics, Chemistry.</p2>
+                        </li>
+                        <li class="services__modal-service">
+                          <p2>Scored 78%</p2>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div>
-                <span class="qualification__rounder"></span>
+
+              <!-- SSLC -->
+              <div class="qualification__data">
+                <div class="two">
+                  <h3 class="qualification__title">SSLC</h3>
+                  <span class="qualification__subtitle">Velan Vikhass matric High School - 2019</span>
+                  <div class="services__modal">
+                    <div class="services__modal-content">
+                      <h4 class="services__modal-title">Class 10th Summary :</h4>
+                      <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                          <p2>Subjects studied: Tamil, English, Maths, Science, Social Sciences.</p2>
+                        </li>
+                        <li class="services__modal-service">
+                          <p3>Scored - 65%</p3>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                </div>
               </div>
-            </div>
-            <div class="rdd">
-              <span class="qualification__rounder"></span>
+
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
 
       <section class="skills section" id="skills">
         <h2 class="section-title" >Skills</h2>
         <div class="skills_container bd_grid">
           <div>
-            <h2
+            <!-- <h2
               class="skills_subtitle">
               Professional Skills
-            </h2>
-            <p class="skills_text" >
+            </h2> -->
+            <!-- <p class="skills_text" >
               Without sharpen your weapon; standing on the battlefield would not
               increase your chance of winning
-            </p>
+            </p> -->
 
             <div class="skills_data" >
               <div class="skills_name">
@@ -526,7 +497,7 @@
                 <span class="skill_name">Html</span>
               </div>
               <div class="skill_bar skill_html"></div>
-              <div><span class="skill_percentage">78%</span></div>
+
             </div>
 
             <div class="skills_data" >
@@ -535,7 +506,7 @@
                 <span class="skill_name">CSS</span>
               </div>
               <div class="skill_bar skill_css"></div>
-              <div><span class="skill_percentage">74%</span></div>
+
             </div>
 
             <div class="skills_data" >
@@ -544,17 +515,26 @@
                 <span class="skill_name">JS</span>
               </div>
               <div class="skill_bar skill_js"></div>
-              <div><span class="skill_percentage">63%</span></div>
+            </div>
+             <div class="skills_data" >
+              <div class="skills_name">
+                <i class="bx bxl-react skill_icon"></i>
+                <span class="skill_name">React</span>
+              </div>
+              <div class="skill_bar skill_react"></div>
+
             </div>
           </div>
+           
+
           <div >
-            <div class="skills_data" style="margin-top: 20%;">
+            <div class="skills_data">
               <div class="skills_name">
                 <i class="bx bxl-bootstrap skill_icon"></i>
                 <span class="skill_name">Bootstrap</span>
               </div>
               <div class="skill_bar skill_bootstrap"></div>
-              <div><span class="skill_percentage">83%</span></div>
+
             </div>
 
             <div class="skills_data" >
@@ -563,16 +543,32 @@
                 <span class="skill_name">Jquery</span>
               </div>
               <div class="skill_bar skill_jquery"></div>
-              <div><span class="skill_percentage">63%</span></div>
             </div>
 
+           
+
+            <div class="skills_data">
+              <div class="skills_name">
+                <i class="bx bxl-figma skill_icon"></i>
+                <span class="skill_name">Figma</span>
+              </div>
+              <div class="skill_bar skill_figma" style="width: 70%; background: #4070f4;"></div>
+
+            </div>
+
+            <div class="skills_data">
+              <div class="skills_name">
+                <i class="bx bxl-flutter skill_icon"></i>
+                <span class="skill_name">Flutter</span>
+              </div>
+              <div class="skill_bar skill_flutter" style="width: 55%; background: #4070f4;"></div>
+            </div>
             <div class="skills_data" >
               <div class="skills_name">
                 <i class="bx bxl-react skill_icon"></i>
-                <span class="skill_name">React</span>
+                <span class="skill_name">Database</span>
               </div>
-              <div class="skill_bar skill_react"></div>
-              <div><span class="skill_percentage">42%</span></div>
+              <div class="skill_bar skill_database" style="width: 55%; background: #4070f4;"></div>
             </div>
 
           </div>
@@ -641,11 +637,10 @@
       </div>
 
       <div class="services__data">
-        <i class="bx bx-laptop services__icon"></i>
-        <h3 class="services__title">Web Development</h3>
+        <i class="bx bx-data services__icon"></i>
+        <h3 class="services__title">Database</h3>
         <p class="services__description">
-          Front-end of websites using React or HTML, CSS and Vanilla JavaScript.</br>
-          Spring Boot as the backend framework.
+          Database design and management for structured data storage, efficient queries, relationships, and secure application integration.
         </p>
         <!-- <a href="#contact" class="button services__button">Know More</a> -->
       </div>
@@ -669,7 +664,7 @@
         <p class="footer_title">V Dinesh Kumar</p>
         <div class="footer_socials">
           <a
-            href="https://github.com/StudentDinesh"
+            href="https://github.com/dineshdk28"
             class="footer_icon">
             <i class="fa-brands fa-github"></i></a>
             <a
@@ -685,7 +680,7 @@
             class="footer_icon">
             <i class="fa-brands fa-instagram"></i></a>
         </div>
-        <p1>&copy 2024 copyright at all right reserved by <c>V Dinesh kumar</c><br>Skill Development learning centre</p1>
+        <p1>&copy 2027 copyright at all right reserved by <c>V Dinesh kumar</c></p1>
       </footer>
     </main>
     <script src="try.js"></script>
